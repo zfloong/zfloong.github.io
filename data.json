@@ -801,6 +801,11 @@
               "icon": "icons/lowendbox_com.png"
             },
             {
+              "title": "InfiCheesy VPS监控",
+              "url": "https://vps.inficheesy.com/",
+              "icon": "icons/vps_inficheesy_com.png"
+            },
+            {
               "title": "DigVPS（AFF）",
               "url": "https://digvps.com/",
               "icon": "icons/digvps_com.png"
