@@ -217,6 +217,13 @@
               "pos": 8
             },
             {
+              "title": "YT Music",
+              "url": "https://music.youtube.com/",
+              "icon": "icons/music_youtube_com.png",
+              "locked": true,
+              "pos": 9
+            },
+            {
               "title": "Z-Library",
               "url": "https://zh.z-library.sk/",
               "icon": "icons/zh_z_library_sk.png"
